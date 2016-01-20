@@ -1,14 +1,14 @@
 # PetCapsuleCloud Software
-### * Login 
+### Login 
 (Recover Password, autentikaattori sovellus puhelimeen tai oston mukana tuleva pikkulaite, josta saa kirjautumisen yhteydessä koodin)
-### * Home näkymä
+### Home näkymä
 * näkyy lemmikit ja niiden status eli milloin syönyt viimeksi jne.
-### * Alerts
+### Alerts
 * jos lemmikki huutanut koko päivän, näkee mikä sillä on hätänä, esim. video kuvaa tietystä ajankohdasta
 
 ### Streaming
 * voi katsoa suoralähetystä lemmikistä sekä videona viimeiset 24 tuntia
 
-# Kamera
+### Kamera
 * Pantakamera Bluetoothilla yhdistetty OBUun.
 * OBUssa oma kamera kopassa
