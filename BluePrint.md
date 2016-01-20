@@ -3,12 +3,21 @@ Tyäukko
 1. Löytää petcapsule tuotteen, innostuu
 2. katsoo netistä
 3. Voi tilata netistä/ostaa jälleenmyyjiltä(Lemmikkikaupat)
+
+Tilaa netistä
+
 4. Hakee paketin postista
 5. Avaa paketin
 6. Käyttöohjeet
 7. Käynnistää laitteen ja konffaa jos osaa.
 8. Katsoo netistä opetusvideon miten konfigurointi tapahtuu.
 9. Jos ei osaa soittaa "kaverille" petcapsule helpdeskiin tai esim helpson
+
+Ostaa kaupasta
+
+4. Ostaa täyspaketin
+5. Myyjä kysyy lemmikkien tiedot ja konffaa valmiiksi, tekee tunnukset pilveen.
+6. Työukko vie paketin kotii
 
 Paketti kotona
 
