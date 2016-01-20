@@ -1,8 +1,6 @@
 Tyäukko
 1. Löytää petcapsule tuotteen, innostuu
-
 2. katsoo netistä
-
 3. Voi tilata netistä/ostaa jälleenmyyjiltä(Lemmikkikaupat)
 4. Hakee paketin postista
 5. Avaa paketin
