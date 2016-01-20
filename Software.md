@@ -1,4 +1,9 @@
 # PetCapsuleCloud Software
+
+on pilvipalvelu johon voit yhdistää oman OBUsi.
+kaikki tiedot tallentuvat pilveen
+
+
 ### Login 
 (Recover Password, autentikaattori sovellus puhelimeen tai oston mukana tuleva pikkulaite, josta saa kirjautumisen yhteydessä koodin)
 ### Home näkymä
