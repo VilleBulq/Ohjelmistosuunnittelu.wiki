@@ -18,4 +18,9 @@ Laatikon mukana:
 * Tukinumero
 * Asennus DVD/Videolinkki
 
+Kaupassa tarjotaan:
+* PetCapsule laatikko
+* Lisäosat
+* Asennus kotiin
+* Liittymän luominen paikan päällä
 
