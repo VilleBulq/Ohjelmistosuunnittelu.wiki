@@ -3,6 +3,8 @@
 1. Löytää petcapsule tuotteen, innostuu
 2. katsoo netistä
 3. Voi tilata netistä/ostaa jälleenmyyjiltä(Lemmikkikaupat)
+* Eri malleja (Basic, Premium, Pro)
+* Lisälaitteita(Herkkunamikone)
 
 ## Tilaa netistä
 
