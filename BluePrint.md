@@ -14,7 +14,7 @@
 1. Hakee paketin postista
 2. Avaa paketin
 3. Käyttöohjeet
-4. Laitteen mukana tule koodi jolla liitetään OBU käyttäjän [PetCapsuleCloud](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Software)PetcapsuleCloud "tunnukseen"
+4. Laitteen mukana tule koodi jolla liitetään OBU käyttäjän [PetCapsuleCloud](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Software)"tunnukseen"
 5. Käynnistää laitteen ja konffaa jos osaa.
 6. Katsoo netistä opetusvideon miten konfigurointi tapahtuu.
 7. Jos ei osaa soittaa "kaverille" petcapsule helpdeskiin tai esim helpson
