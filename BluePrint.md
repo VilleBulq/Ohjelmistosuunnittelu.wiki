@@ -1,0 +1,23 @@
+Tyäukko
+1. Löytää petcapsule tuotteen, innostuu
+2. katsoo netistä
+3. Voi tilata netistä/ostaa jälleenmyyjiltä(Lemmikkikaupat)
+4. Hakee paketin postista
+5. Avaa paketin
+6. Käyttöohjeet
+7. Käynnistää laitteen ja konffaa jos osaa.
+8. Katsoo netistä opetusvideon miten konfigurointi tapahtuu.
+9. Jos ei osaa soittaa "kaverille" petcapsule helpdeskiin tai esim helpson
+///
+10. Luo tunnukset PetCapsuleCloudiin
+11. Kirjaudu ja liitä laite.
+12. Port forwading?
+13. Lataa Mobiilisofta/Koneen selaimella
+14 .näe elukkasi! Ehkä
+///
+Lähde lomalle
+1. Vie laatikko/tuote
+2. Kaverille?
+3. Lemmikkihoitolaan joka tukee PetCapsule konseptia?
+//Ulkomailla, ei verkkoyhteyttä.
+* GSM? Vastaanotin
