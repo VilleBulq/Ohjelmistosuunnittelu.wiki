@@ -11,26 +11,27 @@
 
 ## Tilaa netistä
 
-4. Hakee paketin postista
-5. Avaa paketin
-6. Käyttöohjeet
-7. Käynnistää laitteen ja konffaa jos osaa.
-8. Katsoo netistä opetusvideon miten konfigurointi tapahtuu.
-9. Jos ei osaa soittaa "kaverille" petcapsule helpdeskiin tai esim helpson
+1. Hakee paketin postista
+2. Avaa paketin
+3. Käyttöohjeet
+4. Laitteen mukana tule koodi jolla liitetään OBU käyttäjän PetcapsuleClouf "tunnukseen"
+5. Käynnistää laitteen ja konffaa jos osaa.
+6. Katsoo netistä opetusvideon miten konfigurointi tapahtuu.
+7. Jos ei osaa soittaa "kaverille" petcapsule helpdeskiin tai esim helpson
 
 ## Ostaa kaupasta
 
-4. Ostaa täyspaketin
-5. Myyjä kysyy lemmikkien tiedot ja konffaa valmiiksi, tekee tunnukset pilveen.
-6. Työukko vie paketin kotii
+1. Ostaa täyspaketin
+2. Myyjä kysyy lemmikkien tiedot ja konffaa valmiiksi, tekee tunnukset pilveen.
+3. Työukko vie paketin kotii
 
 ## Paketti kotona
 
-10. Luo tunnukset PetCapsuleCloudiin
-11. Kirjaudu ja liitä laite.
-12. Port forwading?
-13. Lataa Mobiilisofta/Koneen selaimella
-14 .näe elukkasi! Ehkä
+1. Luo tunnukset PetCapsuleCloudiin
+2. Kirjaudu ja liitä laite.
+3. Port forwading?
+4. Lataa Mobiilisofta/Koneen selaimella
+5. näe elukkasi! Ehkä
 
 ## Työukko lähtee lomalle
 
