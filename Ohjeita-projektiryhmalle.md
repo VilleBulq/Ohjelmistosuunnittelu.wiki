@@ -6,16 +6,16 @@ Petcapsule "ohjaus/kamerayksikkö"
 Petcapsule "GPS" panta
 
 Petcapsule palvelu/tietokanta
-*Kamerakuva
-*Lämpötila
-*Kosteus
-*Ääni
-*Mobiilisovellus (Alustariippumaton)
+* Kamerakuva
+* Lämpötila
+* Kosteus
+* Ääni
+* Mobiilisovellus (Alustariippumaton)
 
 Laatikon mukana:
-*Käyttöohjeet
-*MobiiliAppin softa/linkki
-*Tukinumero
-*Asennus DVD/Videolinkki
+* Käyttöohjeet
+* MobiiliAppin softa/linkki
+* Tukinumero
+* Asennus DVD/Videolinkki
 
 
