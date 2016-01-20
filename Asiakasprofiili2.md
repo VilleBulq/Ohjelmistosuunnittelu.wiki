@@ -13,3 +13,7 @@ mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vieräht
 ### Ryhmä/segmentti:
 
 Mahdollinen PetCapsule-yrittäjä
+
+### Välineet ja vehkeet:
+
+Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
