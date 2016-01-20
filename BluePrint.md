@@ -36,3 +36,6 @@ Työukko lähtee lomalle
 Työukko lähtee lomalle - ei nettiä
 
 * GSM? Vastaanotin
+## Tilattavissa olevat palvelut
+* Ulkoiluttaminen
+
