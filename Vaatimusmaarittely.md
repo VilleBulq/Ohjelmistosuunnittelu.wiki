@@ -6,17 +6,17 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero X.Y
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Ville Pulkkinen ja Joni Korpihalkola
 
 
 
@@ -26,7 +26,7 @@ Sisällysluettelo ?
 
 
 ## Johdatus
-
+Dokumentissa esitellään PetCapsule-ohjelmiston käyttötarkoitukset, asiakasprofiilit jne
   * Mikä on tämän dokumentin tehtävä? 
   * Mihin se liittyy ? 
   * Tärkeätä tietää
