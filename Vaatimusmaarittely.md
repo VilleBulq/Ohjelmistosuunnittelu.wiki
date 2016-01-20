@@ -84,8 +84,8 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili2
+[Jarno Purnu 28v tradenomi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1)
+[Olga Tammimäki 36v opiskelija](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili2)
 * https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3
 * https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4
 * https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5
