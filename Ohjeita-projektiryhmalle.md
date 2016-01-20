@@ -1,3 +1,21 @@
 # Täällä on ohjeita, ja hommia ryhmälle
--Tee blueprint
--ideointi
+### PetCapsule -Tuote
+Tuote:
+Petcapsule "laatikko"
+Petcapsule "ohjaus/kamerayksikkö"
+Petcapsule "GPS" panta
+
+Petcapsule palvelu/tietokanta
+-Kamerakuva
+-Lämpötila
+-Kosteus
+-Ääni
+-Mobiilisovellus (Alustariippumaton)
+
+Laatikon mukana:
+Käyttöohjeet
+MobiiliAppin softa/linkki
+Tukinumero
+Asennus DVD/Videolinkki
+
+
