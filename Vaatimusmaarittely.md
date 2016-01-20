@@ -93,9 +93,15 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili2
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili7
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili8
+* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili9
 
 
 ## Sidosryhmäkartta (Stakeholder map)
