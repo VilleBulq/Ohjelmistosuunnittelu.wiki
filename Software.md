@@ -5,6 +5,7 @@
 * näkyy lemmikit ja niiden status eli milloin syönyt viimeksi jne.
 ### * Alerts
 * jos lemmikki huutanut koko päivän, näkee mikä sillä on hätänä, esim. video kuvaa tietystä ajankohdasta
+
 ### Streaming
 * voi katsoa suoralähetystä lemmikistä sekä videona viimeiset 24 tuntia
 
