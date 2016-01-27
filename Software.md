@@ -17,3 +17,9 @@ kaikki tiedot tallentuvat pilveen
 ### Kamera
 * Pantakamera Bluetoothilla yhdistetty OBUun.
 * OBUssa oma kamera kopassa
+
+### Laitteet
+* IPTV(Viihde palvelut)
+* Puhelin (Äly)
+* Tietokone
+* Tabletti 
