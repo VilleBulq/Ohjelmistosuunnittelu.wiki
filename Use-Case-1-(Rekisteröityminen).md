@@ -1,33 +1,14 @@
 
 
+## Rekisteröityminen PetCapsule-palveluun
 
-Käyttötapauskuvaus-pohja
+### Yleiskuvaus
+Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
 
-# Lähde
+### Joni Korpihalkola ja Ville Pulkkinen
 
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
-
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
-## Kuva
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
-
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+* 27.1.2016 Versio 1.0
+* Rekisteröityminen
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
