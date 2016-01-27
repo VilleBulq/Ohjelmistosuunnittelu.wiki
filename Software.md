@@ -1,5 +1,5 @@
 # PetCapsuleCloud Software
-
+![](https://openclipart.org/image/300px/svg_to_png/67357/software-box-1.png&disposition=attachment)
 on pilvipalvelu johon voit yhdistää oman OBUsi.
 kaikki tiedot tallentuvat pilveen
 
