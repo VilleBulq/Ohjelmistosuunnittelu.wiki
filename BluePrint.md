@@ -1,3 +1,5 @@
+![](https://openclipart.org/image/300px/svg_to_png/233857/House-Blueprint.png&disposition=attachment)
+
 ## Tyäukko
 
 1. Löytää petcapsule tuotteen, innostuu
