@@ -31,4 +31,5 @@ kaikki tiedot tallentuvat pilveen
 * Palvelut (Ulkoilu, Ruokinta, Lääkäkäri)
 * Lemmikin tiedot (Nimi, Ikä, Sairaudet, Rotu, Ruokavalio)
 * Omistajan tiedot (Puh, Osoite, Nimi, Ikä, Laskutustiedot)
+* Kopan tiedot (Lämpötila,kosteus)
 
