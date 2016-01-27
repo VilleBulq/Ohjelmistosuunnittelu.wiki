@@ -24,3 +24,7 @@ Kaupassa tarjotaan:
 * Asennus kotiin
 * Liittymän luominen paikan päällä
 
+# Panta
+* ID ja omistajan tiedot(puhelinnumero,nimi)
+* Kamera
+
