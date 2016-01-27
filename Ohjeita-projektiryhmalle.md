@@ -5,26 +5,26 @@ Petcapsule "laatikko"
 Petcapsule "ohjaus/kamerayksikkö"
 Petcapsule "GPS" panta
 
-Petcapsule palvelu/tietokanta
+### Petcapsule palvelu/tietokanta
 * Kamerakuva
 * Lämpötila
 * Kosteus
 * Ääni
 * Mobiilisovellus (Alustariippumaton)
 
-Laatikon mukana:
+### Laatikon mukana:
 * Käyttöohjeet
 * MobiiliAppin softa/linkki
 * Tukinumero
 * Asennus DVD/Videolinkki
 
-Kaupassa tarjotaan:
+### Kaupassa tarjotaan:
 * PetCapsule laatikko
 * Lisäosat
 * Asennus kotiin
 * Liittymän luominen paikan päällä
 
-# Panta
+### Panta
 * ID ja omistajan tiedot(puhelinnumero,nimi)
 * Kamera
 
