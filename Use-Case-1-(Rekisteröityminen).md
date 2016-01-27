@@ -18,13 +18,13 @@ Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+* Käyttäjä ostanut PetCapsule laatikon
+* Käyttäjällä toimiva yhteys internettiin
 
 ### Käyttötapauksen kuvaus
 1. Käyttäjä avaa petcapsule.fi verkkosivun tai mobiilisovelluksen
 2. Käyttäjä painaa "Rekisteröidy" painiketta
-3. Käyttäjä täyttää nimensä, sähköposti, puhelinnumeronsa, osoitteensa, postinumero.
+3. Käyttäjä täyttää nimensä, sähköposti, puhelinnumeronsa, osoitteensa, postinumero ja PetCapsule laatikon numeron.
 4. Sivusto ilmoittaa, että rekisteröinti onnistui.
 5. Sivusto lähettää käyttäjän sähköpostiin varmistusviestin.
 6. Käyttäjä avaa sähköpostinsa, klikkaa varmistuslinkkiä.
