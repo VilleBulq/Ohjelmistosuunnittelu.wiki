@@ -1,4 +1,6 @@
 # Asiakas saa PetCapsule eläinhäkin kotiin
+
+![](https://openclipart.org/image/300px/svg_to_png/167230/1326944178.png&disposition=attachment)
 * Laatikon mukana tulee asennusDVD ja käyttöohje
 * Asiakas asentaa asennusDVD:llä sovelluksen tietokoneelle, jolla voi käyttää PetCapsuleCloudia tai asentaa sen verkosta.
 * Asiakas asentaa linkistä sovelluksen kännykälle, jolla voi käyttää PetCapsuleCloudia
