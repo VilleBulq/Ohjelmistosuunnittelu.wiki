@@ -33,3 +33,5 @@ kaikki tiedot tallentuvat pilveen
 * Omistajan tiedot (Puh, Osoite, Nimi, Ikä, Laskutustiedot)
 * Kopan tiedot (Lämpötila,kosteus)
 
+### Sosiaalinen media
+* Jakaa kuvat,videot yms. Twitteriin, omaan blogiin, Facebookkiin
