@@ -22,17 +22,21 @@ Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
   * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 
 ### Käyttötapauksen kuvaus
+* 1. Käyttäjä avaa petcapsule.fi verkkosivun tai mobiilisovelluksen
+* 2. Käyttäjä painaa "Rekisteröidy" painiketta
+* 3. Käyttäjä täyttää nimensä, sähköposti, puhelinnumeronsa, osoitteensa, postinumero.
+* 4. Sivusto ilmoittaa, että rekisteröinti onnistui.
+* 5. Sivusto lähettää käyttäjän sähköpostiin varmistusviestin.
+* 6. Käyttäjä avaa sähköpostinsa, klikkaa varmistuslinkkiä.
+* 7. Sivusto ilmoittaa, että sähköpostiosoite on varmistettu.
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
 
 ### Poikkeukset
  
-   * P1	
+* P1. Verkkosivu on alhaalla
+* P2. Rekisteröityminen ei onnistunut (esim. väärä puhelinnumero tai osoite, sähköpostiosoite varattu)
+* P3. Tietokantaan ei saatu yhteyttä
+* P4. Sähköposti ei saapunut perille  
 
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
