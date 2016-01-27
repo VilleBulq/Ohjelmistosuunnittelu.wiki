@@ -26,6 +26,7 @@ kaikki tiedot tallentuvat pilveen
 * Tabletti 
 
 ### Tietokanta/Palvelin
+* HTTPS
 * Pilvessä
 * Oma verkkolevy (Videoit, Kuvat, Lokit, Äänet)
 * Lemmikin GPS Sijainti
