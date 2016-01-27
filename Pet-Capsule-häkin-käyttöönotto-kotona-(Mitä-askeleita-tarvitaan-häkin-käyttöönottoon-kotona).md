@@ -9,6 +9,8 @@
 * PetCapsuleCloudiin kirjaudutaan käyttäjätunnuksella ja salasanalla
 
 ## käyttöönotto
+
+![](https://openclipart.org/image/300px/svg_to_png/122611/Beagle-1-by-Merlin2525-medium.png&disposition=attachment)
 * Rekisteröidy laatikon ohjekirjassa olevilla tunnuksilla.
 * Vaihda salasana (vaihtoehtona vaihtaa myös tunnus)
 * Liitä laatikon tunnusnumero rekisteröitymisen yhteydessä
