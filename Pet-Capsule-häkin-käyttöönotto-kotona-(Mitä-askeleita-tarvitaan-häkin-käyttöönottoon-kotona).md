@@ -6,6 +6,7 @@
 * Laatikko alustetaan verkkoon kytkemällä siihen ensin verkkokauppa
 * PetCapsuleCloudiin kirjaudutaan käyttäjätunnuksella ja salasanalla
 
+## käyttöönotto
 * Rekisteröidy laatikon ohjekirjassa olevilla tunnuksilla.
 * Vaihda salasana (vaihtoehtona vaihtaa myös tunnus)
 * Liitä laatikon tunnusnumero rekisteröitymisen yhteydessä
