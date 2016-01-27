@@ -22,13 +22,13 @@ Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
   * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 
 ### Käyttötapauksen kuvaus
-* 1. Käyttäjä avaa petcapsule.fi verkkosivun tai mobiilisovelluksen
-* 2. Käyttäjä painaa "Rekisteröidy" painiketta
-* 3. Käyttäjä täyttää nimensä, sähköposti, puhelinnumeronsa, osoitteensa, postinumero.
-* 4. Sivusto ilmoittaa, että rekisteröinti onnistui.
-* 5. Sivusto lähettää käyttäjän sähköpostiin varmistusviestin.
-* 6. Käyttäjä avaa sähköpostinsa, klikkaa varmistuslinkkiä.
-* 7. Sivusto ilmoittaa, että sähköpostiosoite on varmistettu.
+1. Käyttäjä avaa petcapsule.fi verkkosivun tai mobiilisovelluksen
+2. Käyttäjä painaa "Rekisteröidy" painiketta
+3. Käyttäjä täyttää nimensä, sähköposti, puhelinnumeronsa, osoitteensa, postinumero.
+4. Sivusto ilmoittaa, että rekisteröinti onnistui.
+5. Sivusto lähettää käyttäjän sähköpostiin varmistusviestin.
+6. Käyttäjä avaa sähköpostinsa, klikkaa varmistuslinkkiä.
+7. Sivusto ilmoittaa, että sähköpostiosoite on varmistettu.
 
 
 ### Poikkeukset
