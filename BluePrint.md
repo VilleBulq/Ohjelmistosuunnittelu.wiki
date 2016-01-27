@@ -1,4 +1,4 @@
-![](https://openclipart.org/image/300px/svg_to_png/233857/House-Blueprint.png&disposition=attachment)
+![](https://www.lucidchart.com/publicSegments/view/9aafe309-30b7-4e10-aef1-7e68be3ddd1d/image.png)
 
 ## Tyäukko
 
