@@ -23,3 +23,12 @@ kaikki tiedot tallentuvat pilveen
 * Puhelin (Äly)
 * Tietokone
 * Tabletti 
+
+### Tietokanta/Palvelin
+* Pilvessä
+* Oma verkkolevy (Videoit, Kuvat, Lokit, Äänet)
+* Lemmikin GPS Sijainti
+* Palvelut (Ulkoilu, Ruokinta, Lääkäkäri)
+* Lemmikin tiedot (Nimi, Ikä, Sairaudet, Rotu, Ruokavalio)
+* Omistajan tiedot (Puh, Osoite, Nimi, Ikä, Laskutustiedot)
+
