@@ -78,7 +78,7 @@ NarsuMan, PetCapsule yritys.
 * Rahoittaja, Massimiehet Inc.
 * PetCapsule-tuotteen myyjät lemmikkieläinkaupoissa
 * PetCapsule-laatikon valmistajat, BigIndustry Inc.
-* SuurAsiakas1, kolmen tai useamman lemmikkieläimen omistaja.
+* SuurAsiakas1, kolmen tai useamman lemmikkieläimen omistaja. [Jarno Purnu 28v tradenomi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1)
 * Asiakas2, parin lemmikkieläimen omistaja
 * Asiakas3, yhden lemmikkieläimen omistaja, [Kalervo Pulsu Kalervo, 72v, yksi verikoira Keijo](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4)
 * Asiakas4, eksoottisten eläinten omistaja, [Matias Moilanen, harrastaa eksoottisia eläimiä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3)
