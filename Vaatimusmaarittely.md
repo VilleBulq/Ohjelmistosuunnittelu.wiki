@@ -68,7 +68,7 @@ NarsuMan, PetCapsule yritys.
 
 
 ### Sidosryhmäkartta
-![Sidosryhmäkartta](https://www.lucidchart.com/publicSegments/view/eb4aab69-6a41-4a16-b949-74bb4a185973/image.png)
+![Sidosryhmäkartta](https://www.lucidchart.com/publicSegments/view/1bd63dc8-0980-4861-83de-4272b68be2cb/image.png)
 ### Sidosryhmät tarkemmin
 
 * PetCapsuleHotels, PetCapsuleHotel - hoitopaikkojen omistajat
@@ -87,14 +87,13 @@ Tunnistetut asiakasprofiilit
 
 * [Jarno Purnu 28v tradenomi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1)
 * [Olga Tammimäki 36v opiskelija](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili2)
-* [](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3)
-* [](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4)
-* [Maija Laatikka Maija, 34v, ](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5)
-* [Kalervo Pulsu Kalervo, 72v, yksi verikoira Keijo](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6)
-* [Mauri, 29v, Tilattu hyökkääjä, uhka ohjelmistolle](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili7)
-* [Jamppa K. Ukka, 41v, viisi lemmikkiä ](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili8)
-* [Eliisa Avanto, 85v, lapsenlapset asikkaita, monta lemmikkiä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili9)
-
+* [Matias Moilanen, harrastaa eksoottisia eläimiä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3)
+* [Kalervo Pulsu Kalervo, 72v, yksi verikoira Keijo](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4)
+* [Jamppa K. Ukka, 41v, viisi lemmikkiä ](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5)
+* [Eliisa Avanto, 85v, lapsenlapset asikkaita, monta lemmikkiä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6)
+* [Mauri, 29v, Tilattu hyökkääjä, uhka ohjelmistolle](https://github.com/VilleBulq/Hyökkääjäprofiili)
+* [Maija Laatikka Maija, PetCapsule-hotellin työntekijä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/TyöntekijäProfiili)
+* [Simo Selin, 55v, Eläinoikeusaktivisti, seuraa palvelua tarkalla silmällä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/ViranomainenProfiili)
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 [Työmiehen asiakaspolku](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/BluePrint)
 
