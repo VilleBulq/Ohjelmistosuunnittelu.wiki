@@ -7,7 +7,7 @@ Käyttäjä kirjautuu Petcapsulecloudiin omilla Petcapsule tunnuksillaan ja sela
 
 ### Ville Pulkkinen
 
-* 27.1.2016 Versio 1.0
+* 3.2.2016 Versio 1.0
 * Palvelut
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
@@ -21,6 +21,7 @@ Käyttäjä kirjautuu Petcapsulecloudiin omilla Petcapsule tunnuksillaan ja sela
 * Käyttäjä ostanut PetCapsule laatikon
 * Käyttäjällä toimiva yhteys internettiin
 * Käyttäjällä PetCapsule tunnukset
+* Petcapsulelaatikko liitetty tunnuksiin
 
 ### Käyttötapauksen kuvaus
 1. Käyttäjä avaa petcapsule.fi verkkosivun tai mobiilisovelluksen
@@ -40,24 +41,12 @@ Käyttäjä kirjautuu Petcapsulecloudiin omilla Petcapsule tunnuksillaan ja sela
 * P3. Tietokantaan ei saatu yhteyttä
 * P4. PetCapsule OBU on rikki/ei saada yhteyttä
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
-	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Asiakas voi katsella palveluitaan ja nauhoittaa videokuvaa palvelimelle tai ottaa kuvia.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
+Muutoksia tehdään n.10/päivässä
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
