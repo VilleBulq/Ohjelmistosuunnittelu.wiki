@@ -94,6 +94,7 @@ Tunnistetut asiakasprofiilit
 * [Mauri, 29v, Tilattu hyökkääjä, uhka ohjelmistolle](https://github.com/VilleBulq/Hyökkääjäprofiili)
 * [Maija Laatikka Maija, PetCapsule-hotellin työntekijä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/TyöntekijäProfiili)
 * [Simo Selin, 55v, Eläinoikeusaktivisti, seuraa palvelua tarkalla silmällä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/ViranomainenProfiili)
+
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 [Työmiehen asiakaspolku](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/BluePrint)
 
