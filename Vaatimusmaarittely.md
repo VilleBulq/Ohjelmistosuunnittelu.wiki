@@ -45,8 +45,7 @@ Asiakkaan vietyä lemmikkinsä PetCapsuleHotel - hoitoon voi hän tilata Cloudin
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+NarsuMan, PetCapsule yritys.
 
 ### Toimittaja
 
