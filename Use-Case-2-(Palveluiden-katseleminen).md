@@ -10,11 +10,10 @@ Käyttäjä kirjautuu Petcapsulecloudiin omilla Petcapsule tunnuksillaan ja sela
 * 3.2.2016 Versio 1.0
 * Palvelut
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	käyttäjä	Luku- ja kirjoitusoikeudet
+  * rooli 2	pääkäyttäjä	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
