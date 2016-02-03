@@ -28,7 +28,7 @@ Käyttäjä poistaa Petcapsule laatikon tunnuksistaan jos ei enää tarvitse laa
 5. Sivusto kysyy varmistusta että "Haluatko varmasti poistaa laatikon".
 6. Käyttäjä valitsee kyllä.
 7. Sivusto ilmoittaa, että poisto onnistui
-8. Nyt voit myydä laatikon eteenpäin
+8. Nyt voit myydä laatikon eteenpäin mutta uuden käyttäjän on maksettava liitymismaksu
 
 
 ### Poikkeukset
