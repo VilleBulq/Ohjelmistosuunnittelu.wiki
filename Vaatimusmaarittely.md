@@ -8,7 +8,7 @@ tv:NarsuMan
 
 ## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 0.1
 
 ### Materiaalin luokittelu
 
@@ -32,6 +32,8 @@ Dokumentissa esitellään PetCapsule-ohjelmiston käyttötarkoitukset, asiakaspr
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 PetCapsule-ohjelmiston tarkoituksena on myydä asiakkaille mahdollisuus katsoa lemmikkieläintään esimerkiksi töistä tai lomilta. Palvelu perustuu lemmikkieläinlaatikkoon, jonka mukana voi ostaa pannan, jossa on GPS ja kamera. Laatikon mukana tulee myös kameroita, joilla asiakas voi katsoa lemmikkiäänsä. Lemmikkiä voi seurata PetCapsuleCloud-ohjelmiston kautta, jossa on suoralähetys laatikon ja pannan kameroista sekä mahdollisuus katsoa videokuvaa kuluneesta päivästä. Cloudista voi myös katsoa GPS:n avulla lemmikin sijaintia reaaliajassa.
+
+Asiakkaan vietyä lemmikkinsä PetCapsuleHotel - hoitoon voi hän tilata Cloudin kautta eläimelle esimerkiksi kävelyn, leikkiajan tai parempaa ruokaa.
 
 
 
@@ -66,21 +68,19 @@ PetCapsule-ohjelmiston tarkoituksena on myydä asiakkaille mahdollisuus katsoa l
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
 
-### Sidosryhmät (Stakeholders)
+### Sidosryhmäkartta
 ![sadsad](https://www.lucidchart.com/publicSegments/view/eb4aab69-6a41-4a16-b949-74bb4a185973/image.png)
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
-Sidosryhmät (esimerkkejä)
-
+### Sidosryhmät tarkemmin
 * [Linkki sidosryhmän omaan sivuun]()
 * PetCapsuleHotels, PetCapsuleHotel - hoitopaikkojen omistajat
 * Rahoittaja, Massimiehet Inc.
 * PetCapsule-tuotteen myyjät lemmikkieläinkaupoissa
 * PetCapsule-laatikon valmistajat, BigIndustry Inc.
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
+* SuurAsiakas1, kolmen tai useamman lemmikkieläimen omistaja.
+* Asiakas2, parin lemmikkieläimen omistaja
+* Asiakas3, yhden lemmikkieläimen omistaja.
 * Palvelun väärinkäyttäjät/hyökkääjät, 9chan ja ebinlauta
 * Eläinkuiskaajat Oy, Kilpailija
 
@@ -98,17 +98,8 @@ Tunnistetut asiakasprofiilit
 * https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili8
 * https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili9
 
-
-## Sidosryhmäkartta (Stakeholder map)
-
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
-
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-
 [Työmiehen asiakaspolku](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/BluePrint)
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 
 ## Palvelun osa-aluejako (Service Domain areas)
