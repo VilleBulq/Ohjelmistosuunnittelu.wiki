@@ -195,7 +195,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Laatikon poistaminen](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-3-%28Laatikon-poistaminen%29)
 
 ### Käyttötapaus 4
 
