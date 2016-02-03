@@ -80,8 +80,10 @@ NarsuMan, PetCapsule yritys.
 * PetCapsule-laatikon valmistajat, BigIndustry Inc.
 * SuurAsiakas1, kolmen tai useamman lemmikkieläimen omistaja.
 * Asiakas2, parin lemmikkieläimen omistaja
-* Asiakas3, yhden lemmikkieläimen omistaja.
-* Palvelun väärinkäyttäjät/hyökkääjät, 9chan ja ebinlauta
+* Asiakas3, yhden lemmikkieläimen omistaja, [Kalervo Pulsu Kalervo, 72v, yksi verikoira Keijo](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4)
+* Asiakas4, eksoottisten eläinten omistaja, [Matias Moilanen, harrastaa eksoottisia eläimiä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3)
+* Viranomainen, [Simo Selin, 55v, Eläinoikeusaktivisti, seuraa palvelua tarkalla silmällä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/ViranomainenProfiili)
+* Palvelun väärinkäyttäjät/hyökkääjät, 9chan ja ebinlauta, [Mauri, 29v, Tilattu hyökkääjä, uhka ohjelmistolle](https://github.com/VilleBulq/Hyökkääjäprofiili)
 * Eläinkuiskaajat Oy, Kilpailija
 
 Tunnistetut asiakasprofiilit 
