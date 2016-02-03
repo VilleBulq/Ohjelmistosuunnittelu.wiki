@@ -31,6 +31,9 @@ Dokumentissa esitellään PetCapsule-ohjelmiston käyttötarkoitukset, asiakaspr
   * Mihin se liittyy ? 
   * Tärkeätä tietää
   * Oleellista lukijalle ?
+PetCapsule-ohjelmiston tarkoituksena on myydä asiakkaille mahdollisuus katsoa lemmikkieläintään esimerkiksi töistä tai lomilta. Palvelu perustuu lemmikkieläinlaatikkoon, jonka mukana voi ostaa pannan, jossa on GPS ja kamera. Laatikon mukana tulee myös kameroita, joilla asiakas voi katsoa lemmikkiäänsä. Lemmikkiä voi seurata PetCapsuleCloud-ohjelmiston kautta, jossa on suoralähetys laatikon ja pannan kameroista sekä mahdollisuus katsoa videokuvaa kuluneesta päivästä. Cloudista voi myös katsoa GPS:n avulla lemmikin sijaintia reaaliajassa.
+
+
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
