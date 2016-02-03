@@ -39,6 +39,7 @@ PetCapsule-ohjelmiston tarkoituksena on myydä asiakkaille mahdollisuus katsoa l
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
+[Työukon käyttäjätarina](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/BluePrint)
 
 ### Tilaaja
 
@@ -74,14 +75,14 @@ PetCapsule-ohjelmiston tarkoituksena on myydä asiakkaille mahdollisuus katsoa l
 Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
+* PetCapsuleHotels, PetCapsuleHotel - hoitopaikkojen omistajat
+* Rahoittaja, Massimiehet Inc.
+* PetCapsule-tuotteen myyjät lemmikkieläinkaupoissa
+* PetCapsule-laatikon valmistajat, BigIndustry Inc.
 * SuurAsiakasA, NordMan Oy, yritysasiakas
 * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* Palvelun väärinkäyttäjät/hyökkääjät, 9chan ja ebinlauta
+* Eläinkuiskaajat Oy, Kilpailija
 
 Tunnistetut asiakasprofiilit 
 
