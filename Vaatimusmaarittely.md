@@ -69,9 +69,9 @@ Asiakkaan vietyä lemmikkinsä PetCapsuleHotel - hoitoon voi hän tilata Cloudin
 
 
 ### Sidosryhmäkartta
-
+![Sidosryhmäkartta](https://www.lucidchart.com/publicSegments/view/eb4aab69-6a41-4a16-b949-74bb4a185973/image.png)
 ### Sidosryhmät tarkemmin
-* [Linkki sidosryhmän omaan sivuun](https://www.lucidchart.com/publicSegments/view/eb4aab69-6a41-4a16-b949-74bb4a185973/image.png)
+
 * PetCapsuleHotels, PetCapsuleHotel - hoitopaikkojen omistajat
 * Rahoittaja, Massimiehet Inc.
 * PetCapsule-tuotteen myyjät lemmikkieläinkaupoissa
