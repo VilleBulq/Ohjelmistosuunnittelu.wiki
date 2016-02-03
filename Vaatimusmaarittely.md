@@ -85,15 +85,15 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-[Jarno Purnu 28v tradenomi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1)
-[Olga Tammimäki 36v opiskelija](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili2)
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili7
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili8
-* https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili9
+* [Jarno Purnu 28v tradenomi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili1)
+* [Olga Tammimäki 36v opiskelija](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili2)
+* [](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3)
+* [](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili4)
+* [Maija Laatikka Maija, 34v, ](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5)
+* [Kalervo Pulsu Kalervo, 72v, yksi verikoira Keijo](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6)
+* [Mauri, 29v, Tilattu hyökkääjä, uhka ohjelmistolle](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili7)
+* [Jamppa K. Ukka, 41v, viisi lemmikkiä ](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili8)
+* [Eliisa Avanto, 85v, lapsenlapset asikkaita, monta lemmikkiä](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili9)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 [Työmiehen asiakaspolku](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/BluePrint)
