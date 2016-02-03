@@ -71,9 +71,9 @@ NarsuMan, PetCapsule yritys.
 
 
 ### Sidosryhmäkartta
-![Sidosryhmäkartta](https://www.lucidchart.com/publicSegments/view/1bd63dc8-0980-4861-83de-4272b68be2cb/image.png)
 
-![joo](https://www.lucidchart.com/publicSegments/view/03c93710-349b-4148-92b6-30d30c96170b/image.png)
+![Sidosryhmäkartta](https://www.lucidchart.com/publicSegments/view/03c93710-349b-4148-92b6-30d30c96170b/image.png)
+
 ### Sidosryhmät tarkemmin
 
 * PetCapsuleHotels, PetCapsuleHotel - hoitopaikkojen omistajat
