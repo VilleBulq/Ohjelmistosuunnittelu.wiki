@@ -59,3 +59,6 @@ v3
 Esim. Muutoksia tehdään n.100/päivässä
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+
+### Sekvenssikaavio
+![](https://www.lucidchart.com/publicSegments/view/153978f7-f37b-49fa-afa9-4232d04d76bd/image.png)
