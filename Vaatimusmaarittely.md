@@ -112,9 +112,8 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Clientti työpöydille
+  * Mobiilisovellus
 
 ohjelmiston osa-alueita/lohkoja?
 
@@ -200,11 +199,11 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29](Rekisteröityminen)
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-2-%28Palveluiden-katseleminen%29](Palveluiden katsominen)
 
 ### Käyttötapaus 3
 
