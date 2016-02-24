@@ -127,18 +127,18 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku rekisteröityminen [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6](Asiakasprofiili6) näkökulmasta
 
-* lorem ipsum
+* 85-vuotias vanha rouva haluaa yksinkertaisen käyttöliittymän, jossa painikkeet ja sivut ovat selkeitä. Rekisteröitymislomake on kirjoitettu selkeällä suomella. Rekisteröitymislomakkeessa voisi olla Help-painike tarkemmille täyttöohjeille.
+* Blue Print-kuva: 
+
+
+### Asiakaspolku palveluiden katsominen [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5](Asiakasprofiili5) näkökulmasta
+
+* Ukka käyttää palvelua iPadilta, joten käyttöliittymän tulee olla mobiilisovelluksessa tabletille hyvin ja selkeästi suunniteltu. Painikkeet tarpeeksi isoja, jotta ei tapahdu misclickkejä.
 * Blue Print-kuva ?
 
-
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku tuotten laatikon poistaminen [asiakasprofiili_3] näkökulmasta
 
 * lorem ipsum
 * Blue Print-kuva ?
@@ -153,7 +153,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Pantakamera
   * Jakaminen sosiaalimediassa
   * Lemmikki: Ruokkiminen, Ulkoilu, Lääkäri
-  * Mitä ovat oleelliset ominaiduudet ?
+  * Oleelliset ominaisuudet:
 
 ### Ominaisuus 1 Suoratoisto
 
