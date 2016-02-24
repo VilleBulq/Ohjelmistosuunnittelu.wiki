@@ -147,39 +147,50 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
+  * Streaming/Suoratoisto, Video ja kuva-arkisto
+  * Videopuhelu
+  * Laatikon lisääminen
+  * Lemmikkien lisääminen
+  * Pantakamera
+  * Jakaminen sosiaalimediassa
+  * Lemmikki: Ruokkiminen, Ulkoilu, Lääkäri
   * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Ominaisuus 1 Suoratoisto
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Kuvaus: Asiakas voi katsoa suoratoistona videokuvaa joko lemmikkinsä pantakamerasta tai kameroista, jotka on asennettu kotiin. 
+  * Vaatimukset: Tarpeeksi nopea internet-liittymä ja laitteisto, joka pystyy suoratoistamana videota.
+  * UI-Näkymä: 
+  * Testauksessa huomioitavaa: Videolaadun määrittäminen, jotta toimii huonommallakin liittymällä. Osaa toistaa reaaliajassa, ei viivettä. 
 
-### Ominaisuus 2
+### Ominaisuus 2 Jakaminen sosiaalisessa mediassa
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Kuvaus: Asiakas voi jakaa kuvia tai videoita helposti lemmikistään sosiaalisessa mediassa, esim. Facebook, Twitter, Instagram yms.
+  * Vaatimukset: Tili jossakin sosiaalisessa mediassa, helppo jakaminen ja viestin liittäminen esim. kuvaan
+  * UI-Näkymä: 
+  * Testauksessa huomioitavaa: Yhteensopivuus sosiaalisen median sivujen ja palveluiden kanssa. "Confirm"-valinta, että asiakas ei vahingossa jaa sellaista mitä ei halua. 
 
-### Ominaisuus 3
+### Ominaisuus 3 Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Kuvaus: Asiakas voi ottaa videopuheluyhteyden lemmikkinsä kanssa
+  * Vaatimukset: Laitteisto, joka tukee videopuhelua molemmissa päissä. Tarpeeksi nopea internet-yhteys.
+  * UI-Näkymä:
+  * Testauksessa huomioitavaa: Videopuhelun
 
-### Ominaisuus 4
+### Ominaisuus 4 Lemmikkipalvelut
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Kuvaus: Kun asiakkaan lemmikki on PetCapsule hotellissa, hän voi tilata lemmikilleen ulkoilun, ruokintaa tai lääkärin palveluita. 
+  * Vaatimukset: Hotellissa on ulkoilu,ruokinta ja lääkäripalvelu. Asiakas halukas tilaamaan kyseisiä palveluita
+  * UI-Näkymä:
+  * Testauksessa huomioitavaa:
+
+### Ominaisuus 5 Video- ja kuva-arkisto
+
+  * Kuvaus: Asiakas voi tallentaa kuvia ja videoita pilvipalveluun, josta niitä voi katsoa milloin tahansa.
+  * Vaatimukset: Laitteessa internet yhteys ja pystyy katsomaan videoita/kuvia.
+  * UI-Näkymä:
+  * Testauksessa huomioitavaa: Kuvat ja videoit voi lajitella koon, lisäyspäivämäärän mukaan. Kuvia voi tallentaa omalle koneelle. 
+
 
 ## Käyttötapaukset
 
