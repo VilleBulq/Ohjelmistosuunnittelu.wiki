@@ -160,7 +160,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Kuvaus: Asiakas voi katsoa suoratoistona videokuvaa joko lemmikkinsä pantakamerasta tai kameroista, jotka on asennettu kotiin. 
   * Vaatimukset: Tarpeeksi nopea internet-liittymä ja laitteisto, joka pystyy suoratoistamana videota.
-  * UI-Näkymä: 
+  * UI-Näkymä: [NinjaMock](https://ninjamock.com/s/DH8NS)
   * Testauksessa huomioitavaa: Videolaadun määrittäminen, jotta toimii huonommallakin liittymällä. Osaa toistaa reaaliajassa, ei viivettä. 
 
 ### Ominaisuus 2 Jakaminen sosiaalisessa mediassa
