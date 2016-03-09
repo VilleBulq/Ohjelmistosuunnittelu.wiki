@@ -154,6 +154,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Jakaminen sosiaalimediassa
   * Lemmikki: Ruokkiminen, Ulkoilu, Lääkäri
   * Oleelliset ominaisuudet:
+  * Login mockup: [FluidUI](https://www.fluidui.com/editor/live/preview/p_erw7n3XWhGgfsTbO7pcWMSSQHP1CHRpA.1457526358059)
 
 ### Ominaisuus 1 Suoratoisto
 
