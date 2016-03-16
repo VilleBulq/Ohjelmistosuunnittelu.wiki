@@ -183,6 +183,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Vaatimukset: Hotellissa on ulkoilu,ruokinta ja lääkäripalvelu. Asiakas halukas tilaamaan kyseisiä palveluita
   * UI-Näkymä:
   * Testauksessa huomioitavaa:
+![Petcapsule](https://raw.githubusercontent.com/VilleBulq/Ohjelmistosuunnittelu/master/Capture.PNG)
 
 ### Ominaisuus 5 Video- ja kuva-arkisto
 
