@@ -10,7 +10,7 @@
 
 ### Testin kuvaus
 
-Tarkista että rekisteöitymisen vahvistukseen ei mene yli 60sek, kuormistus 100%
+Tarkista että rekisteröitymisen vahvistukseen sähköpostin avulla ei mene yli 60sek, kuormistus 100%
 
 ### Testin tavoite
 
@@ -18,8 +18,8 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröit
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan rekisteröitymispyyntö palveluun saa kestää normaalisti korkeintaan 10sek sekuntia   
-  * Käyttötapaus: [UC12345]()
+  * Vaatimus: [REQID10202]() Asiakkaan rekisteröitymispyyntö palveluun saa kestää korkeintaan 60 sekuntia, normaalisti 10 sekuntia.
+  * Käyttötapaus: [[Käyttötapaus 1](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29)](1)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
@@ -29,24 +29,23 @@ esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnu
 ### Testiaskeleet (Test Steps)
 
 esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 100%
  1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+ 2. Mittaa rekisteröitymisen vahvistusviestin saapumiseen kulunut aika
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* esim. Rekisteröitymisen vahvistus tapahtuu heti
+ * *Huomioi:* esim. Rekisteröitymisen vahvistuslinkki latautuu nopeasti (alle 2s)
+ * *Huomioi:* esim. Rekisteröityminen onnistui ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Jokainen rekisteröityminen onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Rekisteröitymisen vahvistusviestin saapumiseen kului aikaa < 60 sekuntia
+FAIL Rekisteröitymisen vahvistusviestin saapumiseen kului aikaa > 60 sekuntia. Rekisteröityminen ei onnistunut tai viesti ei saapunut perille sähköpostiin.
