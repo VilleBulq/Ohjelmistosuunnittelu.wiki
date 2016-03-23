@@ -1,26 +1,24 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
+  * Testitapauksen suunnittelija: Ville Pulkkinen
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Luontipvm : 23.03.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 23.03.2016 - VilleBulq - testitapaus luotu
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Tarkista että rekisteöitymisen vahvistukseen ei mene yli 60sek, kuormistus 100%
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröitymiseen käytettävään aikaan. rekisteröityminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REQID10202]() Asiakkaan rekisteröitymispyyntö palveluun saa kestää normaalisti korkeintaan 10sek sekuntia   
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: [XXXXX]()
 
