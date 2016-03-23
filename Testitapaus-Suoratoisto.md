@@ -10,7 +10,7 @@
 
 ### Testin kuvaus
 
-Tarkista että rekisteöitymisen vahvistukseen ei mene yli 60sek, kuormistus 100%
+Tarkista että suoratoiston lataamiseen ei mene yli 30sek yli 1MB/S internet yhteydellä
 
 ### Testin tavoite
 
