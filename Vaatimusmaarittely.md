@@ -271,7 +271,8 @@ Ohjelmiston osa-alueita
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
-#### Testitapaukset
+Testitapaukset
+
 * [Video- ja kuva-arkisto](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Testitapaus-Video--ja-kuva-arkisto)
 * [Suoratoisto](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Testitapaus-Suoratoisto)
 * [Jakaminen somessa](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Testitapaus-Sosiaalisessa-mediassa-jakaminen)
