@@ -24,10 +24,9 @@ Sisällysluettelo ?
 
 ## Johdatus
 Dokumentissa esitellään PetCapsule-ohjelmiston käyttötarkoitukset, asiakasprofiilit jne
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * Dokumentissa on kaikki PetCapsule konseptiin liittyvät suunnitelmat
+  * Dokumentin lukijalla täytyy olla jonkinlainen käsitys ohjelmistosuunnittelusta
+
 PetCapsule-ohjelmiston tarkoituksena on myydä asiakkaille mahdollisuus katsoa lemmikkieläintään esimerkiksi töistä tai lomilta. Palvelu perustuu lemmikkieläinlaatikkoon, jonka mukana voi ostaa pannan, jossa on GPS ja kamera. Laatikon mukana tulee myös kameroita, joilla asiakas voi katsoa lemmikkiäänsä. Lemmikkiä voi seurata PetCapsuleCloud-ohjelmiston kautta, jossa on suoralähetys laatikon ja pannan kameroista sekä mahdollisuus katsoa videokuvaa kuluneesta päivästä. Cloudista voi myös katsoa GPS:n avulla lemmikin sijaintia reaaliajassa.
 
 Asiakkaan vietyä lemmikkinsä PetCapsuleHotel - hoitoon voi hän tilata Cloudin kautta eläimelle esimerkiksi kävelyn, leikkiajan tai parempaa ruokaa.
@@ -36,7 +35,7 @@ Asiakkaan vietyä lemmikkinsä PetCapsuleHotel - hoitoon voi hän tilata Cloudin
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
+  * Tarkoituksena saada toimiva ratkaisu lemmikkien "hotellille".
   * Asiakastarina
 [Työukon käyttäjätarina](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/BluePrint)
 
@@ -108,14 +107,16 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
   * Clientti työpöydille
   * Mobiilisovellus
+  * Responsiivinen muotoilu joka sopii jokaiselle laitteelle.
 
-ohjelmiston osa-alueita/lohkoja?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+Ohjelmiston osa-alueita
+
+  * Hallintapaneeli
+  * Tietokanta-palvelut
+  * Käyttöliittymät
+  * Autentikointi
+  * Laskutus
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
