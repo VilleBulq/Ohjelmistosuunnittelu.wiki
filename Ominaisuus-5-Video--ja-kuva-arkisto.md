@@ -2,5 +2,7 @@
 
   * Kuvaus: Asiakas voi tallentaa kuvia ja videoita pilvipalveluun, josta niitä voi katsoa milloin tahansa.
   * Vaatimukset: Laitteessa internet yhteys ja pystyy katsomaan videoita/kuvia.
-  * UI-Näkymä: 
+  * UI-Näkymä:
+
+![VideoArkistoMockUp](https://github.com/VilleBulq/Ohjelmistosuunnittelu/blob/master/VideoarkistoMockUp.PNG) [NinjaMock-preview](https://ninjamock.com/s/DH8NS)
   * Testauksessa huomioitavaa: Kuvat ja videoit voi lajitella koon, lisäyspäivämäärän mukaan. Kuvia voi tallentaa omalle koneelle. 
