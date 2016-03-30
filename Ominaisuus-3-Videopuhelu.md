@@ -3,4 +3,4 @@
   * Kuvaus: Asiakas voi ottaa videopuheluyhteyden lemmikkinsä kanssa
   * Vaatimukset: Laitteisto, joka tukee videopuhelua molemmissa päissä. Tarpeeksi nopea internet-yhteys.
   * UI-Näkymä:
-  * Testauksessa huomioitavaa: Videopuhelun
+  * Testauksessa huomioitavaa: Videopuhelun toimivuus
