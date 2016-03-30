@@ -148,19 +148,13 @@ Ohjelmiston osa-alueita
 
 ![](https://www.lucidchart.com/publicSegments/view/bb78654e-49bc-4399-bb10-5e9b277dc2e0/image.png)
 
-### Käyttötapaus 1
+### Käyttötapaukset
 
    * [Rekisteröityminen](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29)
 
-### Käyttötapaus 2
-
    * [Palveluiden katsominen] (https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-2-%28Palveluiden-katseleminen%29)
 
-### Käyttötapaus 3
-
    * [Laatikon poistaminen](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-3-%28Laatikon-poistaminen%29)
-
-### Käyttötapaus 4
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
