@@ -1,1 +1,6 @@
-s
+### Ominaisuus 6 Rekisteröinti
+
+  * Kuvaus: Asiakas voi rekisteröityä PetCapsule-palveluun ja kirjautua sisään tekemillään tunnuksilla.
+  * Vaatimukset: Laitteessa internet-yhteys
+  * UI-Näkymä: [Login- ja rekisteröinti UI](https://www.fluidui.com/editor/live/preview/p_erw7n3XWhGgfsTbO7pcWMSSQHP1CHRpA.1457526358059)
+  * Testauksessa huomioitavaa: Kuvat ja videoit voi lajitella koon, lisäyspäivämäärän mukaan. Kuvia voi tallentaa omalle koneelle. 
