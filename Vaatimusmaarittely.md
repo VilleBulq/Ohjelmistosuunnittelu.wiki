@@ -243,7 +243,6 @@ Ohjelmiston osa-alueita
 
   * Tunnistetut luokkaehdokkaat
 
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
 ### Luokkamalli (Class Diagram)
 
