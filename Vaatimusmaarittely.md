@@ -122,18 +122,18 @@ Ohjelmiston osa-alueita
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku rekisteröityminen [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6](Asiakasprofiili6) näkökulmasta
+### Asiakaspolku rekisteröityminen [Asiakasprofiili 6] (https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6) näkökulmasta
 
 * 85-vuotias vanha rouva haluaa yksinkertaisen käyttöliittymän, jossa painikkeet ja sivut ovat selkeitä. Rekisteröitymislomake on kirjoitettu selkeällä suomella. Rekisteröitymislomakkeessa voisi olla Help-painike tarkemmille täyttöohjeille.
 * Blue Print-kuva: 
 
 
-### Asiakaspolku palveluiden katsominen [Asiakasprofiili 5](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5) näkökulmasta
+## Asiakaspolku palveluiden katsominen [Asiakasprofiili 5](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5) näkökulmasta
 
 * Ukka käyttää palvelua iPadilta, joten käyttöliittymän tulee olla mobiilisovelluksessa tabletille hyvin ja selkeästi suunniteltu. Painikkeet tarpeeksi isoja, jotta ei tapahdu misclickkejä.
 * Blue Print-kuva ?
 
-### Asiakaspolku tuotten laatikon poistaminen [asiakasprofiili_3] näkökulmasta
+## Asiakaspolku tuotten laatikon poistaminen [asiakasprofiili 3] (https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3) näkökulmasta
 
 * lorem ipsum
 * Blue Print-kuva ?
