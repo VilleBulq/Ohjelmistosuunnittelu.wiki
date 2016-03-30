@@ -221,8 +221,8 @@ Ohjelmiston osa-alueita
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
    * Tarvittavat tiedot prototyypin tarkasteluun
+
 [Suoratoisto prototyyppi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-1-Suoratoisto)
 
 
