@@ -128,7 +128,7 @@ Ohjelmiston osa-alueita
 * Blue Print-kuva: 
 
 
-### Asiakaspolku palveluiden katsominen [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5](Asiakasprofiili5) näkökulmasta
+### Asiakaspolku palveluiden katsominen (https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili5)[Asiakasprofiili5] näkökulmasta
 
 * Ukka käyttää palvelua iPadilta, joten käyttöliittymän tulee olla mobiilisovelluksessa tabletille hyvin ja selkeästi suunniteltu. Painikkeet tarpeeksi isoja, jotta ei tapahdu misclickkejä.
 * Blue Print-kuva ?
