@@ -218,6 +218,9 @@ Ohjelmiston osa-alueita
    * Tarvittavat tiedot prototyypin tarkasteluun
 
 [Suoratoisto prototyyppi](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-1-Suoratoisto)
+[Jakaminen sosiaalisessa mediassa](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-2-Jakaminen-sosiaalisessa-mediassa)
+[Videopuhelu](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-3-Videopuhelu)
+[Palvelut](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-4-Lemmikkipalvelut)
 
 
 ## Palvelun/ohjelmiston arkkitehtuuri
