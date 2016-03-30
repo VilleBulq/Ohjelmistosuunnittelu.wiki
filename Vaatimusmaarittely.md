@@ -150,11 +150,11 @@ Ohjelmiston osa-alueita
 
 ### Käyttötapaus 1
 
-   * [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29](Rekisteröityminen)
+   * [Rekisteröityminen](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29)
 
 ### Käyttötapaus 2
 
-   * [https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-2-%28Palveluiden-katseleminen%29](Palveluiden katsominen)
+   * [Palveluiden katsominen] (https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-2-%28Palveluiden-katseleminen%29)
 
 ### Käyttötapaus 3
 
