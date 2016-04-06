@@ -81,7 +81,7 @@ NarsuMan, PetCapsule yritys.
 
 ### Sidosryhmäkartta
 
-![Sidosryhmäkartta](https://www.lucidchart.com/publicSegments/view/03c93710-349b-4148-92b6-30d30c96170b/image.png)
+![Sidosryhmäkartta](https://github.com/VilleBulq/Ohjelmistosuunnittelu/blob/master/image.png)
 
 ### Sidosryhmät tarkemmin
 
