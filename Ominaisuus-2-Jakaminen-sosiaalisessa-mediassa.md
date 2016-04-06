@@ -1,5 +1,6 @@
-### Ominaisuus 2 Jakaminen sosiaalisessa mediassa [Testitapaus jakaminen sosiaalisessa mediassa](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Testitapaus-Sosiaalisessa-mediassa-jakaminen)
+### Ominaisuus 2 Jakaminen sosiaalisessa mediassa 
 
+  * [Testitapaus jakaminen sosiaalisessa mediassa](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Testitapaus-Sosiaalisessa-mediassa-jakaminen)
   * Kuvaus: Asiakas voi jakaa kuvia tai videoita helposti lemmikistään sosiaalisessa mediassa, esim. Facebook, Twitter, Instagram yms.
   * Vaatimukset: Tili jossakin sosiaalisessa mediassa, helppo jakaminen ja viestin liittäminen esim. kuvaan
   * UI-Näkymä:
