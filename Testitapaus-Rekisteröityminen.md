@@ -14,7 +14,7 @@ Tarkista että rekisteröitymisen vahvistukseen sähköpostin avulla ei mene yli
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröitymiseen käytettävään aikaan. rekisteröityminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröitymiseen käytettävään aikaan. rekisteröityminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
 
 ### Linkit
 
@@ -24,21 +24,19 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröit
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
 
 ### Testiaskeleet (Test Steps)
 
-esim
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 100%
  1. Aseta palvelun kuormitus
  2. Mittaa rekisteröitymisen vahvistusviestin saapumiseen kulunut aika
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Rekisteröitymisen vahvistus tapahtuu heti
- * *Huomioi:* esim. Rekisteröitymisen vahvistuslinkki latautuu nopeasti (alle 2s)
- * *Huomioi:* esim. Rekisteröityminen onnistui ilmestyy välittömästi (alle 1s)
+ * Rekisteröitymisen vahvistus tapahtuu heti
+ * Rekisteröitymisen vahvistuslinkki latautuu nopeasti (alle 2s)
+ * Rekisteröityminen onnistui ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
