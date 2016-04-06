@@ -18,7 +18,7 @@ Jakaminen sosiaalisessa mediassa ei hidastu palvelun kuormituksen takia liian pa
 ### Linkit
 
   * Vaatimus: [REQID1234]() Asiakkaan videoiden ja kuvien jakaminen sosiaalisessa mediassa saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Ominaisuus: [2](Jakaminen sosiaalisessa mediassa)
+  * Ominaisuus: [Jakaminen sosiaalisessa mediassa](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-2-Jakaminen-sosiaalisessa-mediassa)
 
 ### Alkutilanne (Pre-state): 
 
