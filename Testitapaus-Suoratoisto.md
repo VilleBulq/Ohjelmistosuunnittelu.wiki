@@ -20,7 +20,7 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröit
 
   * Vaatimus: [REQID10202]() Asiakkaan rekisteröitymispyyntö palveluun saa kestää normaalisti korkeintaan 10sek sekuntia   
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [Suoratoisto](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-1-Suoratoisto)
 
 ### Alkutilanne (Pre-state): 
 
