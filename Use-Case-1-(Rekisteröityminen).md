@@ -34,31 +34,23 @@ Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
 ### Poikkeukset
  
 * P1. Verkkosivu on alhaalla
-* P2. Rekisteröityminen ei onnistunut (esim. väärä puhelinnumero tai osoite, sähköpostiosoite varattu)
+* P2. Rekisteröityminen ei onnistunut virheellisten tietojen takia
 * P3. Tietokantaan ei saatu yhteyttä
 * P4. Sähköposti ei saapunut perille  
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+* P1: Järjestelmä ilmoittaa käyttäjälle, että verkkosivu on alhaalla, eikä rekisteröityminen onnistu tällä hetkellä.
+* P2: Järjestelmä ilmoittaa käyttäjälle, että rekisteröityminen ei onnistunut virheellisten tietojen takia (esim. väärä puhelinnumero tai osoite, sähköpostiosoite varattu)
+* P3: Järjestelmä ilmoittaa käyttäjälle, että rekisteröityminen ei onnistunut, koska tietokantaan ei saatu yhteyttä tai se on alhaalla. Käyttäjää pyydetään rekisteröitymään uudestaan.
+* P4: Käyttäjä ei saanut rekisteröintivahvistusta sähköpostiin. Käyttäjää pyydetään varmistamaan sähköposti uudestaan ja järjestelmä lähettää rekisteröitymisvahvistuksen uudestaan.
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
-	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
+Käyttäjä on rekisteröity PetCapsule tietokantaan ja hän voi käyttää PetCapsule palvelua tunnu
 Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
 Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-### Sekvenssikaavio
-![](https://www.lucidchart.com/publicSegments/view/153978f7-f37b-49fa-afa9-4232d04d76bd/image.png)
+Uusia käyttäjiä rekisteröityy n. 100 päivässä.
