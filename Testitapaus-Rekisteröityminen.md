@@ -40,8 +40,7 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 100%
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen rekisteröityminen onnistui
+Jokainen rekisteröityminen onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
