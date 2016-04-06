@@ -19,7 +19,7 @@ Videoiden ja kuvien lataaminen ja katselu ei hidastu liian paljon palvelun kuorm
 ### Linkit
 
   * Vaatimus: [REQID10202]() Kuvien lataaminen kestää enintään 3 sekuntia, videoiden 15 sekuntia.   
-  * Ominaisuus: [XXXXX](5) Video- ja kuva-arkisto
+  * Ominaisuus: [Video- ja kuva-arkisto](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-5-Video--ja-kuva-arkisto) 
 
 ### Alkutilanne (Pre-state): 
 
