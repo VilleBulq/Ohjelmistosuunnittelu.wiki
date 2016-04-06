@@ -20,7 +20,7 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi rekisteröit
 
   * Vaatimus: [REQID10202]() Asiakkaan rekisteröitymispyyntö palveluun saa kestää korkeintaan 60 sekuntia, normaalisti 10 sekuntia.
   * Käyttötapaus: [[Käyttötapaus 1](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29)](1)
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [Rekisteröinti](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-6-Rekister%C3%B6inti)
 
 ### Alkutilanne (Pre-state): 
 
