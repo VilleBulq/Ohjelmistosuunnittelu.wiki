@@ -47,11 +47,8 @@ Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
 
 ### Lopputulos	
 
-Käyttäjä on rekisteröity PetCapsule tietokantaan ja hän voi käyttää PetCapsule palvelua tunnu
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Käyttäjä on rekisteröity PetCapsule tietokantaan ja hän voi käyttää PetCapsule palvelua tunnuksillaan
+
 
 ### Käyttötiheys	
 
