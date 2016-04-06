@@ -151,8 +151,7 @@ Ohjelmiston osa-alueita
 
 #### Asiakaspolku tuotten laatikon poistaminen [asiakasprofiili 3] (https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili3) näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+Asiakas3 on harjaantunut tietokoneiden ja internetin kanssa joten laatikon poistaminen ei tule olemaan ongelma.
 
 
 
