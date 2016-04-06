@@ -38,7 +38,7 @@ Käyttäjä rekisteröityy PetCapsule palveluun ostettuaan PetCapsule kopan.
 * P3. Tietokantaan ei saatu yhteyttä
 * P4. Sähköposti ei saapunut perille  
 
-# Poikkeusten kuvaukset
+### Poikkeusten kuvaukset
 
 * P1: Järjestelmä ilmoittaa käyttäjälle, että verkkosivu on alhaalla, eikä rekisteröityminen onnistu tällä hetkellä.
 * P2: Järjestelmä ilmoittaa käyttäjälle, että rekisteröityminen ei onnistunut virheellisten tietojen takia (esim. väärä puhelinnumero tai osoite, sähköpostiosoite varattu)
