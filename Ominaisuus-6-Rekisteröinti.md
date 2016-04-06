@@ -1,6 +1,7 @@
 ### Ominaisuus 6 Rekisteröinti
 
   * Testitapaus: [Rekisteröintitesti](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Testitapaus-Rekister%C3%B6ityminen)
+* [Use case Rekisteröinti](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29)
   * Kuvaus: Asiakas voi rekisteröityä PetCapsule-palveluun ja kirjautua sisään tekemillään tunnuksilla.
   * Vaatimukset: Laitteessa internet-yhteys
   * UI-Näkymä: 
