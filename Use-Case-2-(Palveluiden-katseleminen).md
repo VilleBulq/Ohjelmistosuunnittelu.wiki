@@ -36,9 +36,15 @@ Käyttäjä kirjautuu Petcapsulecloudiin omilla Petcapsule tunnuksillaan ja sela
 ### Poikkeukset
  
 * P1. Verkkosivu/palvelun on alhaalla
-* P2. Kirjautuminen ei onnistu (esim. väärä salasana, väärä käyttäjätunnus, tunnus poistettu)
+* P2. Kirjautuminen ei onnistu 
 * P3. Tietokantaan ei saatu yhteyttä
 * P4. PetCapsule OBU on rikki/ei saada yhteyttä
+
+### Poikkeusten kuvaukset
+
+* P1: Järjestelmä ilmoittaa käyttäjälle, että verkkosivu on alhaalla, eikä rekisteröityminen onnistu tällä hetkellä.
+* P2: Järjestelmä ilmoittaa käyttäjälle, että kirjautuminen ei onnistunut väärien tietojen takia (esim. väärä salasana, väärä käyttäjätunnus, tunnus poistettu). Järjestelmä pyytää käyttäjää syöttämään käyttäjätunnuksen ja salasanan uudelleen.
+* P3: Järjestelmä ilmoittaa käyttäjälle, että kirjautuminen ei onnistunut, koska tietokantaan ei saatu yhteyttä tai se on alhaalla. Käyttäjää pyydetään kirjautumaan uudestaan.
 
 ### Lopputulos	
 
@@ -46,6 +52,4 @@ Asiakas voi katsella palveluitaan ja nauhoittaa videokuvaa palvelimelle tai otta
 
 ### Käyttötiheys
 
-Muutoksia tehdään n.10/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Muutoksia tehdään n. 3/päivä per käyttäjä
