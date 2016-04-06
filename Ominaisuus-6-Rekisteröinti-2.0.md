@@ -1,36 +1,36 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 6 Rekisteröinti
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Joni Korpihalkola
+* Status: Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Asiakas voi rekisteröityä PetCapsule-palveluun ja kirjautua sisään tekemillään tunnuksilla.
 
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+* [Use Case 1 Rekisteröityminen](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Use-Case-1-%28Rekister%C3%B6ityminen%29)
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* [Asiakasprofiili6](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Asiakasprofiili6) haluaa, että käyttöliittymä on yksinkertainen, jossa painikkeet ja sivut ovat selkeitä vanhalle ruovallekkin. Rekisteröitymislomake on kirjoitettu selkeällä suomen kielellä. Rekisteröitymislomakkeessa voisi olla myös Help-painike tarkkemmille täyttöohjeille.
+
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![RekisterointiMockUp](https://github.com/VilleBulq/Ohjelmistosuunnittelu/raw/master/RekisterointiMockUp.PNG)
+
+[Rekisteröinnin käyttöliittymänäkymä](https://www.fluidui.com/editor/live/preview/p_erw7n3XWhGgfsTbO7pcWMSSQHP1CHRpA.1457526358059)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjältä vaadittavat tietokentät (käyttäjänimi, salasana) on kuvattu selkeästi.
+
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
