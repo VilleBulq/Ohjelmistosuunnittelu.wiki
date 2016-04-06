@@ -45,10 +45,11 @@ Käyttäjä kirjautuu Petcapsulecloudiin omilla Petcapsule tunnuksillaan ja sela
 * P1: Järjestelmä ilmoittaa käyttäjälle, että verkkosivu on alhaalla, eikä rekisteröityminen onnistu tällä hetkellä.
 * P2: Järjestelmä ilmoittaa käyttäjälle, että kirjautuminen ei onnistunut väärien tietojen takia (esim. väärä salasana, väärä käyttäjätunnus, tunnus poistettu). Järjestelmä pyytää käyttäjää syöttämään käyttäjätunnuksen ja salasanan uudelleen.
 * P3: Järjestelmä ilmoittaa käyttäjälle, että kirjautuminen ei onnistunut, koska tietokantaan ei saatu yhteyttä tai se on alhaalla. Käyttäjää pyydetään kirjautumaan uudestaan.
+* P4: Järjestelmä ilmoittaa, että PetCapsule laite on rikki tai ei toimi. Järjestelmä pyytää käyttäjää kutsumaan huoltomiehen laitetta varten
 
 ### Lopputulos	
 
-Asiakas voi katsella palveluitaan ja nauhoittaa videokuvaa palvelimelle tai ottaa kuvia.
+Asiakas voi katsella palveluitaan ja nauhoittaa videokuvaa palvelimelle tai ottaa kuvia PetCapsule palvelussa.
 
 ### Käyttötiheys
 
