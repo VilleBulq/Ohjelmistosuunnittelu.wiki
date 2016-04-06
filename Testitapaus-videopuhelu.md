@@ -19,7 +19,7 @@ Videopuhelun muodostaminen testataan eri kuormitusasteilla.
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan videopuhelun muodostaminen kestää korkeintaan 10 sekuntia.
-  * Ominaisuus: [3](Videopuhelu)
+  * Ominaisuus: [Videopuhelu](https://github.com/VilleBulq/Ohjelmistosuunnittelu/wiki/Ominaisuus-3-Videopuhelu)
 
 ### Alkutilanne (Pre-state): 
 
